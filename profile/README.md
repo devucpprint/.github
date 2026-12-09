@@ -1,6 +1,6 @@
 ![dev.ucp.print Logo](../assets/dev-ucp-print.svg)
 
-dev.ucp.print is an international initiative developing specifications to support print procurement through the [Universal Commerce Protocol (UCP)](https://ucp.dev), enabling AI agents to discover, configure, and purchase print products.
+Agentic Print Industry Coalition is an global initiative developing specifications to support print procurement through the [Universal Commerce Protocol (UCP)](https://ucp.dev), enabling AI agents to discover, configure, and purchase print products.
 
 The initiative brings together [Initiative Online Print](https://www.initiative-online-print.de), [bvdm](https://www.bvdm-online.de), [Intergraf](https://www.intergraf.eu), [VIGC](https://www.vigc.be), [PRINTING United Alliance](https://www.printing.org), [CIP4](https://www.cip4.org), [Association for PRINT Technologies](https://printtechnologies.org), [dpsuisse](https://dpsuisse.ch), and the [Ghent Workgroup](https://gwg.org).
 
