@@ -58,3 +58,5 @@ Development of the UCP Print Vertical is coordinated through the participating i
 Individuals and organizations interested in contributing to the initiative are encouraged to contact one of the participating organizations to learn more about opportunities for involvement.
 
 As development progresses, this GitHub organization will serve as a resource for technical specifications, documentation, and related project materials.
+
+Our coalition adheres to the [Contributor Covenant 3.0 Code of Conduct](../CODE_OF_CONDUCT.md). We are committed to fostering a welcoming, inclusive, and respectful community. All contributors and community members are expected to uphold this Code of Conduct when participating in our projects and community spaces.
