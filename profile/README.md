@@ -53,10 +53,53 @@ The specifications and technical approaches described here are subject to change
 
 ## Contributing
 
-Development of the UCP Print Vertical is coordinated through the participating industry organizations listed above.
+The Agentic Print Industry Coalition welcomes both formal participation in the coalition and contributions from the broader technical community.
 
-Individuals and organizations interested in contributing to the initiative are encouraged to contact one of the participating organizations to learn more about opportunities for involvement.
+### Participation in the Coalition
 
-As development progresses, this GitHub organization will serve as a resource for technical specifications, documentation, and related project materials.
+Formal participation in the Agentic Print Industry Coalition is open to companies, industry associations, software providers, and other organizations interested in supporting the development of open specifications for agentic print procurement.
 
-Our coalition adheres to the [Contributor Covenant 3.0 Code of Conduct](../CODE_OF_CONDUCT.md). We are committed to fostering a welcoming, inclusive, and respectful community. All contributors and community members are expected to uphold this Code of Conduct when participating in our projects and community spaces.
+Participating organizations support the initiative through strategic direction, governance, funding, and coordination of technical development activities.
+
+Organizations interested in participating in the coalition should contact [Yvonne Fischer](mailto:yf@initiative-online-print.de).
+
+### Contributing to Technical Projects
+
+Our technical projects are open to contributions from the broader community. Formal participation in the coalition is not required to contribute.
+
+We welcome developers, technical experts, print service providers, and other interested parties to engage in discussions, report issues, propose enhancements, and contribute to the development of specifications, software, documentation, and supporting resources.
+
+### Start a Conversation
+
+Before contributing to a technical project, we encourage you to start a conversation with us. Whether you are reporting an issue, proposing a feature, contributing an implementation, or asking a question, please reach out to the project maintainers or the community.
+
+Your issue, proposal, or question may have already been addressed or discussed. Starting a conversation early helps avoid duplication of effort and ensures that contributions align with the project's scope and technical direction.
+
+### GitHub Issues
+
+GitHub Issues are used to report problems, propose enhancements, submit technical suggestions, and track actionable work within a project.
+
+Opening an Issue, or participating in an existing Issue, is the expected first step before submitting a Pull Request.
+
+### GitHub Discussions
+
+GitHub Discussions provide a forum for open-ended conversation and collaborative exploration. Use Discussions to ask questions, introduce new ideas, explore technical approaches, develop proposals, and gather feedback before opening an Issue or submitting a Pull Request.
+
+### Pull Requests
+
+Before opening a Pull Request, please start a conversation with the project maintainers.
+
+All Pull Requests should reference an existing Issue that describes the problem, enhancement, or proposed change being addressed. This helps ensure that contributions align with project goals and avoids unnecessary effort on work that may already be in progress or outside the project's scope.
+
+### Contribution and Licensing Requirements
+
+> [!IMPORTANT]
+> **Interim Contribution and Licensing Notice**
+>
+> The Agentic Print Industry Coalition is an open initiative committed to the collaborative development and open publication of technical specifications, software, documentation, and supporting resources.
+>
+> While the Agentic Print Industry Coalition has not yet adopted a formal Contributor License Agreement (CLA) or project licensing policy, all contributions to its technical projects should be made with the understanding that these projects are intended to be released under open licensing terms and, where appropriate, contributed to the Universal Commerce Protocol (UCP) under the Apache License, Version 2.0.
+>
+> Contributors should only submit materials that they have the authority to make available under such terms.
+>
+> Contributions may be subject to additional licensing and Contributor License Agreement requirements once these policies have been formally adopted.
