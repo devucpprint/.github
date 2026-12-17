@@ -1,4 +1,4 @@
-![dev.ucp.print Logo](../assets/dev-ucp-print.svg)
+![dev.ucp.print Logo](../assets/agentic-print-industry-coalition.svg)
 
 Agentic Print Industry Coalition is an global initiative developing specifications to support print procurement through the [Universal Commerce Protocol (UCP)](https://ucp.dev), enabling AI agents to discover, configure, and purchase print products.
 
