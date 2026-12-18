@@ -61,7 +61,7 @@ Formal participation in the Agentic Print Industry Coalition is open to companie
 
 Participating organizations support the initiative through strategic direction, governance, funding, and coordination of technical development activities.
 
-Organizations interested in participating in the coalition should contact [Yvonne Fischer](mailto:yf@initiative-online-print.de).
+Organizations interested in participating in the coalition should contact [Yvonne Fischer](mailto:info@initiative-online-print.de).
 
 ### Contributing to Technical Projects
 
